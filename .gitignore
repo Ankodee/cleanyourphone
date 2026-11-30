@@ -56,3 +56,6 @@ launcher/.gradle/
 local.properties
 launcher/local.properties
 *.apk
+
+# Video & Brag Outputs
+brag-output/
