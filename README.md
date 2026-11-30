@@ -167,7 +167,7 @@ Any modern AI coding tool (Claude Code, Antigravity CLI, Gemini CLI, Cursor, Cod
 2. **On your computer:**
    - Clone this repository:
      ```bash
-     git clone https://github.com/<your-username>/cleanyourphone.git
+     git clone https://github.com/Ankodee/cleanyourphone.git
      cd cleanyourphone
      ```
    - Open your assistant in this folder and paste the contents of [`PROMPT.md`](PROMPT.md).
